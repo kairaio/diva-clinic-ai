@@ -1,31 +1,38 @@
-# Diva Clinic AI Skin Analysis
+# Diva Clinic AI — Cosmetic Skin Screening & Appointment Demo
 
-A premium clinic website demo combining guided cosmetic skin screening with appointment booking.
+Public website demonstration for a cosmetic-clinic experience.
 
-## Live Demo
+## Purpose
+Present a premium clinic landing page with a guided cosmetic skin-concern questionnaire and appointment-booking interface.
 
-- GitHub Pages: https://kairaio.github.io/diva-clinic-ai/
-- Repository: https://github.com/kairaio/diva-clinic-ai
+## Features recorded in the project
+- Responsive clinic landing page.
+- Three-step cosmetic skin-analysis demonstration.
+- Guided skin-concern selection.
+- Screening summary and indicative scores.
+- Consultation recommendation.
+- Appointment date and time selection.
+- GitHub Actions deployment workflow for GitHub Pages.
 
-## Features
+## Live demo
+https://kairaio.github.io/diva-clinic-ai/
 
-- Responsive Diva Clinic landing page
-- Three-step AI skin analysis simulation
-- Guided skin concern selection
-- Cosmetic screening summary and scores
-- Consultation recommendation
-- Appointment date and time selection
-- Automatic deployment through GitHub Actions
+## Technology
+Next.js, React, TypeScript, and GitHub Actions (static export / Pages deployment as described by the project).
 
-> The current AI analysis is a clearly labelled demonstration for cosmetic screening. It is not a medical diagnosis.
-
-## Local Development
-
+## Local development
 ```bash
 npm ci
 npm run dev
 ```
 
-## GitHub Pages Deployment
+Build:
+```bash
+npm run build
+```
 
-Every push to the `main` branch automatically builds the static Next.js export and deploys it to GitHub Pages using `.github/workflows/deploy-pages.yml`.
+## Medical and privacy limitations
+The current AI skin analysis is a **demonstration for cosmetic screening only**, not a medical diagnosis, treatment recommendation, or substitute for a qualified clinician. Do not use its scores to make clinical decisions. Before handling real patient information, implement appropriate consent, privacy notices, secure storage, access control, retention/deletion, and applicable health-data compliance.
+
+## Current status
+**Demo website.** GitHub Pages deployment is configured in the repository workflow; verify the live deployment and latest Actions run before describing the current release as operational.
